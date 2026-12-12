@@ -1,0 +1,3 @@
+Hello Paula! Your figures look really nice and your notebook is very clear to follow. I really liked how you explain each step before executing the code and that you explained why you selected the specific coordinates. 
+I also found really interesting how you used NumPy to investigate the number of unique positive values before choosing the number of bins, that is a very usefull trick I did not know :) 
+As for an improvements, I would suggest moving the "import numpy as np" line to the first code cell to keep all imports together in one cell. And I would suggest checking wether glob.glob() found any files before using [0], because the code could give you an error if a file is missing.
